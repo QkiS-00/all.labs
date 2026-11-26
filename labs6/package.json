@@ -1,0 +1,14 @@
+{
+  "name": "lab6-project",
+  "version": "1.0.0",
+  "description": "ООП, Лабораторна робота №6. Побудування програмної системи з множини об’єктів, керованих повідомленнями",
+  "private": true,
+  "scripts": {
+    "start": "electron --ozone-platform=x11 Lab6",
+    "object2": "electron --ozone-platform=x11 Object2",
+    "object3": "electron --ozone-platform=x11 Object3"
+  },
+  "devDependencies": {
+    "electron": "*"
+  }
+}

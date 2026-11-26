@@ -1,0 +1,6 @@
+{
+  "name": "object2",
+  "version": "1.0.0",
+  "description": "Lab6, програма Object2: створює вектор чисел і записує його в буфер обміну",
+  "main": "main.js"
+}

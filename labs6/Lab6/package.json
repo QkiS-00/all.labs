@@ -1,0 +1,6 @@
+{
+  "name": "lab6",
+  "version": "1.0.0",
+  "description": "Lab6, менеджер: запускає Object2 та Object3 і керує ними повідомленнями",
+  "main": "main.js"
+}

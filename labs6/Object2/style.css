@@ -1,0 +1,6 @@
+html, body { margin: 0; height: 100%; font-family: sans-serif; }
+body { display: flex; flex-direction: column; background: #f7f8fa; }
+h2 { flex: none; margin: 0; padding: 10px 14px; font-size: 16px; background: #eceef1; border-bottom: 1px solid #c4c8cf; }
+.wrap { flex: 1 1 0; min-height: 0; overflow: auto; background: white; }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+td { padding: 5px 10px; text-align: right; border-bottom: 1px solid #e3e5ea; border-right: 1px solid #eef0f3; font-size: 13px; }

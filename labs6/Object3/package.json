@@ -1,0 +1,6 @@
+{
+  "name": "object3",
+  "version": "1.0.0",
+  "description": "Lab6, програма Object3: читає вектор з буфера обміну й будує графік",
+  "main": "main.js"
+}
